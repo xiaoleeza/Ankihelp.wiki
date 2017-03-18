@@ -5,3 +5,6 @@
 * FandolHei
 * Palatino Linotype
 * Consolas
+
+# 编译方式
+XeLaTeX -> XeLaTeX
